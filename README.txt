@@ -1,0 +1,1 @@
+Tetris Ultra PWA - local multiplayer demo. Put sounds/ icons in /sounds and /icons if desired.

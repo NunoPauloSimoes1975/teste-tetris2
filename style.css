@@ -1,0 +1,13 @@
+:root{--bg:#071127;--accent:#ff2e2e}
+*{box-sizing:border-box;font-family:Inter,Arial,Helvetica,sans-serif}
+body{margin:0;background:linear-gradient(180deg,#0b1220,#071127);min-height:100vh;color:#fff}
+.splash{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#8fd3f4,#f6a6ff)}
+#logoCanvas{border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,0.6)}
+#cornerLogo{position:fixed;right:16px;top:16px;width:64px;height:64px}
+#cornerLogo img{width:64px;height:64px;border-radius:8px}
+.menu{display:flex;flex-direction:column;align-items:center;gap:18px;padding-top:40px}
+.fbtn{width:320px;cursor:pointer;border-radius:18px;box-shadow:0 12px 30px rgba(0,0,0,0.6);transition:transform .18s}
+.menu-row{display:flex;gap:12px}
+.ps-btn{background:linear-gradient(180deg,#0b1b2b,#132533);border:1px solid rgba(255,255,255,0.06);padding:12px 18px;border-radius:12px;cursor:pointer}
+#game{width:100%;max-width:480px;margin:20px auto;background:#071127;border-radius:12px;overflow:hidden;padding:8px}
+#footerAd{position:fixed;left:0;right:0;bottom:0;height:56px;background:linear-gradient(90deg,#ffd86b,#ff7b7b);display:flex;align-items:center;justify-content:center;font-weight:700;color:#000}

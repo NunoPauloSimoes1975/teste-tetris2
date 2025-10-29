@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tetris Ultra PWA - Multiplayer</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-classic">
+  <div id="banner-ad">[BANNER ADS - espaço reservado]</div>
+
+  <header class="topbar">
+    <h1>Tetris Ultra - Local Multiplayer</h1>
+    <div class="controls-top">
+      <button id="btn-new">Novo Jogo</button>
+      <button id="btn-resume">Retomar</button>
+      <button id="btn-settings">Opções</button>
+      <button id="btn-leader">Leaderboard</button>
+    </div>
+  </header>
+
+  <main class="boards">
+    <section class="board">
+      <h2>Jogador 1 (WASD / Q/E)</h2>
+      <canvas id="canvas1" width="240" height="400"></canvas>
+      <div class="info"><span>Score: <b id="score1">0</b></span> <span>Nível: <b id="level1">1</b></span></div>
+    </section>
+
+    <section class="board">
+      <h2>Jogador 2 (Setas / ,/. )</h2>
+      <canvas id="canvas2" width="240" height="400"></canvas>
+      <div class="info"><span>Score: <b id="score2">0</b></span> <span>Nível: <b id="level2">1</b></span></div>
+    </section>
+  </main>
+
+  <aside id="sidebar" class="panel hidden">
+    <h3>Opções</h3>
+    <label>Som: <input type="checkbox" id="soundToggle" checked></label><br>
+    <label>Música: <input type="checkbox" id="musicToggle" checked></label><br>
+    <label>Tema: 
+      <select id="themeSelect"><option>classic</option><option>dark</option><option>neon</option></select>
+    </label><br>
+    <label>Modo: 
+      <select id="modeSelect"><option value="classic">Clássico</option><option value="timeattack">Time Attack</option><option value="marathon">Marathon</option><option value="endless">Endless</option></select>
+    </label><br>
+    <button id="closeOptions">Fechar</button>
+  </aside>
+
+  <section id="leaderboard" class="panel hidden">
+    <h3>Leaderboard (global local)</h3>
+    <ol id="scoresList"></ol>
+    <button id="closeLead">Fechar</button>
+  </section>
+
+  <audio id="music" loop src="sounds/music.mp3"></audio>
+  <audio id="s-line" src="sounds/line.mp3"></audio>
+  <audio id="s-gameover" src="sounds/gameover.mp3"></audio>
+  <audio id="s-power" src="sounds/powerup.mp3"></audio>
+
+  <script type="module" src="app.js"></script>
+  <script>
+    if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(console.error); }
+  </script>
+</body>
+</html>
